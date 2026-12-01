@@ -1,0 +1,6 @@
+title: "How to Master Rust: The Complete 2027 Roadmap"
+description: "How to master Rust in 2027: a free step-by-step roadmap from ownership and borrowing to traits, async Tokio, unsafe and performance, with the best free and paid books, courses, crates, projects and FAQs."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
